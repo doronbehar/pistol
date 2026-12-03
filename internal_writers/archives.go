@@ -14,7 +14,7 @@ import (
 	"github.com/dustin/go-humanize"
 	"github.com/doronbehar/magicmime"
 
-	clexers "github.com/alecthomas/chroma/v2/lexers"
+	clexers "github.com/alecthomas/chroma/v3/lexers"
 )
 
 

@@ -5,15 +5,15 @@ import (
 	"os"
 	"strconv"
 
-	"github.com/alecthomas/chroma/v2"
+	"github.com/alecthomas/chroma/v3"
 	log "github.com/sirupsen/logrus"
-	cformatters "github.com/alecthomas/chroma/v2/formatters"
-	clexers "github.com/alecthomas/chroma/v2/lexers"
-	cstyles "github.com/alecthomas/chroma/v2/styles"
+	cformatters "github.com/alecthomas/chroma/v3/formatters"
+	clexers "github.com/alecthomas/chroma/v3/lexers"
+	cstyles "github.com/alecthomas/chroma/v3/styles"
 )
 
 func chromaPrint(w io.Writer, contents string, lexer chroma.Lexer) error {
-	iterator, err := lexer.Tokenise(nil, contents)
+	iterator, err := lexer.Tokenise(contents)
 	if err != nil {
 		panic(err)
 	}

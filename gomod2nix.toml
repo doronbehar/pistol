@@ -13,9 +13,9 @@ schema = 3
     version = 'v0.5.3'
     hash = 'sha256-bo6tBgHS+3sl6f4oWpmdFrZjfV6eA/3xAlysSW0bIEs='
 
-  [mod.'github.com/alecthomas/chroma/v2']
-    version = 'v2.27.0'
-    hash = 'sha256-nL8pyVmx45wouhzd1WSYqRu2IuuyiiBqC9f+aScgZXA='
+  [mod.'github.com/alecthomas/chroma/v3']
+    version = 'v3.1.0'
+    hash = 'sha256-tDnbOTdbSiyeb9dIegafcjFJOgvLQ3Iickq8cJj8KCg='
 
   [mod.'github.com/alexflint/go-arg']
     version = 'v1.6.1'
@@ -46,8 +46,8 @@ schema = 3
     hash = 'sha256-GO3az7WiGcwU0OvmocwdfR5ohGRL8NbjscIaMyhAdxE='
 
   [mod.'github.com/dlclark/regexp2/v2']
-    version = 'v2.13.2'
-    hash = 'sha256-ZIzVBaF7mUILr6NMxTw6z6NsSc0R7+9y1JAN6kmdhEQ='
+    version = 'v2.14.0'
+    hash = 'sha256-1FGYhoMC86BdRTGAiAS/FtmhB02zgTJWEgnxGscrI6g='
 
   [mod.'github.com/doronbehar/magicmime']
     version = 'v0.1.1-0.20211127135329-3de4ff29dc49'
@@ -70,8 +70,8 @@ schema = 3
     hash = 'sha256-t1bcXLgrQNOYUVyYEZ0knxcXpsTk4IuJZDjKvyJX75g='
 
   [mod.'github.com/jedib0t/go-pretty/v6']
-    version = 'v6.9.3'
-    hash = 'sha256-+X5E4W+2AT2Isok9qVXZ59k5D8m9cv6ZnuUAnll6Z0I='
+    version = 'v6.9.4'
+    hash = 'sha256-DaSNBs33uR2j37W6i7+eNSgPUwe96jKY2ZpMZWVP4Ps='
 
   [mod.'github.com/klauspost/compress']
     version = 'v1.20.5'
@@ -106,8 +106,8 @@ schema = 3
     hash = 'sha256-wlsKB1zTo4HE45+YQuma9oZPnlmyrybA+DC+Z3RlBeI='
 
   [mod.'github.com/minio/minlz']
-    version = 'v1.3.0'
-    hash = 'sha256-HQDLr3AwIauKJbbcyWY8rX25z5YVjLEE9FVxgI80rHs='
+    version = 'v1.3.1'
+    hash = 'sha256-fTYNHOi+CtjvVKOFU5oL8C5Lnvy92T6TPcKqysJXJfM='
 
   [mod.'github.com/nwaples/rardecode/v2']
     version = 'v2.4.6'
@@ -118,8 +118,8 @@ schema = 3
     hash = 'sha256-ibwPUPCLaBHKRYo93eaPlqlRFB2MW8f/XlImBkg2q2c='
 
   [mod.'github.com/pierrec/lz4/v4']
-    version = 'v4.1.34'
-    hash = 'sha256-iLaFutMhXZJEIfzCuUQyNTE1bjBqOEVUP72ME7yDi9k='
+    version = 'v4.1.35'
+    hash = 'sha256-ieZWs1YOGi8i7UxXyZnnlyqD0WvHWxDuMUVjcc3wMK8='
 
   [mod.'github.com/rivo/uniseg']
     version = 'v0.4.7'
@@ -134,20 +134,20 @@ schema = 3
     hash = 'sha256-C43PjPyDLqiH9rb+TS6PNGaMSIuyDLezMh9OXDSl6o8='
 
   [mod.'github.com/spf13/afero']
-    version = 'v1.15.0'
-    hash = 'sha256-LhcezbOqfuBzacytbqck0hNUxi6NbWNhifUc5/9uHQ8='
+    version = 'v1.16.1'
+    hash = 'sha256-dOrweKVAL4lJNL1fZQBWo2SSA/35/IyIZ2fJk/WW2rg='
 
   [mod.'github.com/stangelandcl/ppmd']
     version = 'v0.1.1'
     hash = 'sha256-9eoFqbF8hYHlA7zN6+v0GzsEUai9yLLvjQ2e4j3OeEg='
 
   [mod.'github.com/ulikunitz/xz']
-    version = 'v0.5.17'
-    hash = 'sha256-KkgxNnViDRkpJy/Xv4OFyLfmIaC7BPLEJTtpvuGP7Ks='
+    version = 'v0.5.18'
+    hash = 'sha256-CP2DalT1w/BtWbR1yG5WYYMSJc7x65s7HVZAGYbMN9I='
 
   [mod.'github.com/zeebo/xxh3']
-    version = 'v1.1.1-0.20260908150653-f7225998cebf'
-    hash = 'sha256-k9u8tEsr7QPTuI/F6ZTcRIzUOBMGaRGPNLu0PpLjSQE='
+    version = 'v1.1.1-0.20261118193009-e05079abbd7d'
+    hash = 'sha256-VCWwZ2YHL9ISvQVP0pDiwWlMNR242rYjIsVhE93MHfg='
 
   [mod.'go4.org']
     version = 'v0.0.0-20261028031214-ed6929a230fe'
