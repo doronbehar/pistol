@@ -1,11 +1,11 @@
 # detects: fpath, sh: no
-fpath .*/tests/inputs/fpath-no-sh$ bat --map-syntax :Markdown --paging=never --style=numbers --color=always %pistol-filename%
+fpath .*/tests/inputs/fpath-no-sh$ bat --map-syntax :Markdown --paging=never --decorations=always --style=numbers --color=always %pistol-filename%
 # detects: fpath, sh: yes
-fpath .*/tests/inputs/fpath-with-sh$ sh: bat --map-syntax :Markdown --paging=never --style=numbers --color=always %pistol-filename% | head -2
+fpath .*/tests/inputs/fpath-with-sh$ sh: bat --map-syntax :Markdown --paging=never --decorations=always --style=numbers --color=always %pistol-filename% | head -2
 # detects: mimetype, sh: no
 text/html elinks -dump -dump-color-mode 1 %pistol-filename%
 # detects: mimetype, sh: yes
-text/plain sh: bat --map-syntax :Markdown --paging=never --style=numbers --color=always %pistol-filename% | head -1
+text/plain sh: bat --map-syntax :Markdown --paging=never --decorations=always --style=numbers --color=always %pistol-filename% | head -1
 # Test extra arguments
 fpath .*/tests/inputs/VERSION.bz2$ bzcat %pistol-extra0% %pistol-extra1% %pistol-filename%
 # Test extra arguments
