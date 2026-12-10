@@ -94,6 +94,7 @@
             # For make check
             pkgs.elinks
             pkgs.gomod2nix
+            pkgs.bat
             asciidoctor
           ];
           # Only useful if I need to play with static compilation out side of
