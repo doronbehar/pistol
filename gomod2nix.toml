@@ -94,8 +94,8 @@ schema = 3
     hash = 'sha256-pmq8KKIb2+qMF3E1cR2B7NAj5joF2tZduyXjIfIlkTk='
 
   [mod.'github.com/mattn/go-runewidth']
-    version = 'v0.0.31'
-    hash = 'sha256-0R1i3gS3Ya0JYUfNdpJ7B1ynWGqRaP0Mxvv6mEz0qSI='
+    version = 'v0.0.32'
+    hash = 'sha256-JsjGx6kVjrDdG3xpVc0h0E3xF1VIVtAcbm6z9yJZRtI='
 
   [mod.'github.com/mholt/archives']
     version = 'v0.1.5'
@@ -146,21 +146,21 @@ schema = 3
     hash = 'sha256-CP2DalT1w/BtWbR1yG5WYYMSJc7x65s7HVZAGYbMN9I='
 
   [mod.'github.com/zeebo/xxh3']
-    version = 'v1.1.1-0.20261202184556-c6fdb4dbc380'
-    hash = 'sha256-GXUUEofkNAVf33YZksJ/n4UBCOg1fya75wWIcFTAZZM='
+    version = 'v1.2.0'
+    hash = 'sha256-FnIdQc2dvxX+BMoYKDYUFCU4jUiN4gGx+A41oot7plY='
 
   [mod.'go4.org']
     version = 'v0.0.0-20261028031214-ed6929a230fe'
     hash = 'sha256-m0MAHXi+MQl3lqTY/eOYsNZd2czCw9LThX9LX/shoZw='
 
   [mod.'golang.org/x/sys']
-    version = 'v0.50.0'
-    hash = 'sha256-3T1I5T5pgbQBxRhN9Q2Ajvsy1kJW9WM/uddR9cOUVNA='
+    version = 'v0.51.0'
+    hash = 'sha256-VwpekRCcFYNHyIV2SEU1sy4ws1DkDI19wj2zzkee6Sc='
 
   [mod.'golang.org/x/term']
-    version = 'v0.48.0'
-    hash = 'sha256-iTwcS7DeeZIc9MEPaTY4SgM0e5OVBim7xW7umCcxdkc='
+    version = 'v0.49.0'
+    hash = 'sha256-sLscY2+h/ovYG5AyZ3XvIsCSIOEfpn4xAf3tOF+V0dc='
 
   [mod.'golang.org/x/text']
-    version = 'v0.44.0'
-    hash = 'sha256-dTeEJZSwSLJ5jumnR+JjT4gSpXW6E22IxT0aCrcf2vQ='
+    version = 'v0.45.0'
+    hash = 'sha256-1HiaqQf9eLU4JZdFzwtRaMQXLYOp4aDmBu6r14ZUSZ4='
