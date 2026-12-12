@@ -6,6 +6,8 @@ import (
 	"fmt"
 	"regexp"
 	"context"
+	"strings"
+	"path/filepath"
 	"golang.org/x/term"
 
 	"github.com/mholt/archives"
@@ -261,7 +263,25 @@ func NewArchiveLister(magic_db, mimeType, filePath string) (func(w io.Writer) er
 				)
 			}
 			if isText {
-				lexer := clexers.MatchMimeType(innerMimeType)
+				// Resolve the lexer from the inner file name, i.e the file
+				// path without the compression extension, just like
+				// NewChromaWriter does for uncompressed files. This way a
+				// compressed text file is highlighted exactly like its
+				// uncompressed counterpart.
+				innerFilePath := strings.TrimSuffix(filePath, filepath.Ext(filePath))
+				lexer := clexers.Match(innerFilePath)
+				if lexer == nil && innerMimeType != "text/plain" {
+					// Only a mimetype that actually names a format is worth
+					// asking chroma about. text/plain isn't one of those: Nu,
+					// the Nushell lexer, claims it along with the shellscript
+					// mimetypes, while chroma's own plaintext lexer
+					// deprioritizes itself and hence never wins that match, so
+					// text/plain resolves to Nu. Plain text belongs to the
+					// fallback lexer below anyway. See:
+					// - https://github.com/alecthomas/chroma/blob/v3.1.0/lexers/embedded/nu.xml#L6-L8
+					// - https://github.com/alecthomas/chroma/blob/v3.1.0/lexers/embedded/plaintext.xml#L8-L9
+					lexer = clexers.MatchMimeType(innerMimeType)
+				}
 				if lexer == nil {
 					lexer = clexers.Fallback
 				}

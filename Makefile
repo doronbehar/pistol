@@ -77,8 +77,11 @@ ifneq (, $(version_ok))
 $(error $(version_ok))
 endif
 
-# The large files are tested separately, see test-large
-TESTS_INPUTS=$(filter-out $(THIS_DIR)/tests/inputs/large.%, \
+# The large files are tested separately, see test-large.
+# README.adoc.gz is generated from README.adoc and compared against it, see test-compressed-text.
+TESTS_INPUTS=$(filter-out \
+	$(THIS_DIR)/tests/inputs/large.% \
+	$(THIS_DIR)/tests/inputs/README.adoc.gz, \
 	$(wildcard $(THIS_DIR)/tests/inputs/*) \
 )
 TESTS_OUTPUTS_CURRENT=$(foreach input, \
@@ -170,6 +173,15 @@ $(THIS_DIR)/tests/outputs/%.current: pistol tests/outputs/%.expected tests/input
 	@diff --report-identical-files $@ $(THIS_DIR)/tests/outputs/$*.expected
 	@rm $@
 
+# Generated from the real README.adoc, so that we always compare against the
+# current one. Hence it is .gitignore'd.
+$(THIS_DIR)/tests/inputs/README.adoc.gz: README.adoc
+	gzip --force --best --to-stdout $< > $@
+
+.PHONY: test-compressed-text
+test-compressed-text: pistol $(THIS_DIR)/tests/inputs/README.adoc.gz
+	@$(THIS_DIR)/tests/compressed-text.sh
+
 # A ~1 GiB high entropy file, so that it barely shrinks when compressed.
 $(THIS_DIR)/tests/inputs/large.log: $(THIS_DIR)/tests/large/log.go
 	go run $< $@
@@ -206,5 +218,5 @@ test-large-archive: pistol $(THIS_DIR)/tests/inputs/large.files.tar.gz $(THIS_DI
 test-large: test-large-text test-large-json test-large-archive
 
 .PHONY: test
-test: $(TESTS_OUTPUTS_CURRENT) test-large
+test: $(TESTS_OUTPUTS_CURRENT) test-compressed-text test-large
 	@$(THIS_DIR)/tests/exit-code.sh
