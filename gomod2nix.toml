@@ -14,8 +14,8 @@ schema = 3
     hash = 'sha256-bo6tBgHS+3sl6f4oWpmdFrZjfV6eA/3xAlysSW0bIEs='
 
   [mod.'github.com/alecthomas/chroma/v3']
-    version = 'v3.1.0'
-    hash = 'sha256-tDnbOTdbSiyeb9dIegafcjFJOgvLQ3Iickq8cJj8KCg='
+    version = 'v3.1.1'
+    hash = 'sha256-7dyz3l/z5gPhLqpOFAB96XPkFGnAkrzIeY7407fkx+c='
 
   [mod.'github.com/alexflint/go-arg']
     version = 'v1.6.1'
@@ -70,8 +70,8 @@ schema = 3
     hash = 'sha256-t1bcXLgrQNOYUVyYEZ0knxcXpsTk4IuJZDjKvyJX75g='
 
   [mod.'github.com/jedib0t/go-pretty/v6']
-    version = 'v6.9.5'
-    hash = 'sha256-VixstJnc1M8Io7lyzzMP4mudpiVi0YQmQbP1ZNbWtxU='
+    version = 'v6.9.6'
+    hash = 'sha256-ybkRyPrXjx3jWEHK1bFAmaw52o3o3d4bZKfIlDLCus8='
 
   [mod.'github.com/klauspost/compress']
     version = 'v1.20.5'
@@ -94,8 +94,8 @@ schema = 3
     hash = 'sha256-pmq8KKIb2+qMF3E1cR2B7NAj5joF2tZduyXjIfIlkTk='
 
   [mod.'github.com/mattn/go-runewidth']
-    version = 'v0.0.32'
-    hash = 'sha256-JsjGx6kVjrDdG3xpVc0h0E3xF1VIVtAcbm6z9yJZRtI='
+    version = 'v0.0.33'
+    hash = 'sha256-aY9geSlXzkLIEaF0jI+DGOjnQJQHv/2lXtoJxP7xyec='
 
   [mod.'github.com/mholt/archives']
     version = 'v0.1.5'
@@ -106,8 +106,8 @@ schema = 3
     hash = 'sha256-wlsKB1zTo4HE45+YQuma9oZPnlmyrybA+DC+Z3RlBeI='
 
   [mod.'github.com/minio/minlz']
-    version = 'v1.3.2'
-    hash = 'sha256-jrT1K/1KzdPoGw+hc3Nonadkw5wbmwyEHSPqnj1Gt6Y='
+    version = 'v1.3.3'
+    hash = 'sha256-5xkSi8nIiX47PHBWz4M+PYZ4+SWPawtN4x8A+yaqMWA='
 
   [mod.'github.com/nwaples/rardecode/v2']
     version = 'v2.4.6'
