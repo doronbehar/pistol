@@ -125,7 +125,7 @@ gomod2nix.toml: go.mod go.sum
 .PHONY: $(NIX_TARGETS)
 $(NIX_TARGETS): gomod2nix.toml
 	@mkdir -p releaseAssets
-	ln -sf $$(nix build \
+	ln -sf $$(nom build \
 		--print-build-logs \
 		--no-link \
 		--print-out-paths \
