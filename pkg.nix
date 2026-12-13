@@ -2,6 +2,7 @@
   lib,
   stdenv,
   buildGoApplication,
+  go,
   version,
   src,
   file,
@@ -15,6 +16,12 @@ buildGoApplication {
   pname = "pistol";
   inherit version src;
   modules = ./gomod2nix.toml;
+
+  # gomod2nix's buildGoApplication derives GOOS/GOARCH from `buildPackages.go`
+  # by default. Passing `go` explicitly gets the target's GOOS/GOARCH, while
+  # nativeBuildInputs splicing still runs the build machine's Go. See:
+  # https://github.com/nix-community/gomod2nix/blob/1201ddd1279c35497754f016ef33d5e060f3da8d/builder/default.nix#L507
+  inherit go;
 
   subPackages = [ "cmd/pistol" ];
   ldflags = [
