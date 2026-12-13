@@ -110,7 +110,12 @@ newVersionFile: VERSION check-git-clean
 	@touch newVersionFile
 endif
 ifeq (,$(wildcard newTag))
-newTag: newVersionFile
+# Build and check every release asset before the tag is created and pushed.
+# A failing build then leaves behind only the local VERSION bump commit, instead of a tag that is already public.
+# The assets must be built after newVersionFile, because the flake embeds both VERSION and the commit it was built from.
+# .NOTPARALLEL preserves that order under make -j, which otherwise ignores the order prerequisites are written in.
+.NOTPARALLEL: newTag
+newTag: newVersionFile $(NIX_TARGETS)
 	git tag -a -m v$(NEXT_VERSION) v$(NEXT_VERSION)
 	git push
 	git push origin --tags v$(NEXT_VERSION)
